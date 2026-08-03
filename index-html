@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Post</title>
+</head>
+<body>
+
+    <h1>Meu Primeiro Post</h1>
+    <p>Aprendendo a incluir imagens com acessibilidade no meu site.</p>
+
+    <img src="https://picsum.photos/400/250" alt="Foto de uma paisagem natural para ilustrar o post do site">
+
+</body>
+</html>
